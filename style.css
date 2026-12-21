@@ -87,3 +87,87 @@ footer {
         font-size: 21px;
     }
 }
+
+
+/* 현재 페이지 메뉴 표시 */
+nav a.active {
+    color: #222222;
+    border-bottom: 2px solid #222222;
+}
+
+/* 기본 정보 */
+.profile {
+    margin-bottom: 48px;
+}
+
+.contact {
+    color: #666666;
+    font-size: 15px;
+}
+
+/* 항목 제목 영문 표기 */
+.en-title {
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #999999;
+}
+
+/* 개별 이력 배치 */
+.entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 14px 0;
+}
+
+.entry-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.entry h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.entry p {
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+/* 세부 정보 */
+.subtext {
+    color: #777777;
+}
+
+/* 기간 표시 */
+.date {
+    color: #777777;
+    font-size: 14px;
+    white-space: nowrap;
+    padding-top: 4px;
+}
+
+/* 개별 이력 구분선 */
+.entry + .entry {
+    border-top: 1px solid #eeeeee;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 600px) {
+    .entry {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .date {
+        padding-top: 0;
+    }
+
+    .en-title {
+        font-size: 12px;
+    }
+}
