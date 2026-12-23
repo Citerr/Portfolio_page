@@ -1,0 +1,309 @@
+
+/* 기본 설정 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #222222;
+    font-family: "Pretendard", "Malgun Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* 상단 메뉴 */
+header {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+nav {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 28px;
+}
+
+nav a {
+    color: #555555;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #000000;
+}
+
+/* 본문 */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0 0 12px;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+p {
+    margin: 8px 0;
+}
+
+section {
+    margin-top: 40px;
+}
+
+/* 하단 푸터 */
+footer {
+    border-top: 1px solid #e5e5e5;
+    padding: 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #888888;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    main {
+        padding: 32px 20px 48px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
+
+
+/* 현재 페이지 메뉴 표시 */
+nav a.active {
+    color: #222222;
+    border-bottom: 2px solid #222222;
+}
+
+/* 기본 정보 */
+.profile {
+    margin-bottom: 48px;
+}
+
+.contact {
+    color: #666666;
+    font-size: 15px;
+}
+
+/* 항목 제목 영문 표기 */
+.en-title {
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #999999;
+}
+
+/* 개별 이력 배치 */
+.entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 14px 0;
+}
+
+.entry-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.entry h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.entry p {
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+/* 세부 정보 */
+.subtext {
+    color: #777777;
+}
+
+/* 기간 표시 */
+.date {
+    color: #777777;
+    font-size: 14px;
+    white-space: nowrap;
+    padding-top: 4px;
+}
+
+/* 개별 이력 구분선 */
+.entry + .entry {
+    border-top: 1px solid #eeeeee;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 600px) {
+    .entry {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .date {
+        padding-top: 0;
+    }
+
+    .en-title {
+        font-size: 12px;
+    }
+}
+
+
+/* 프로젝트 영역 */
+.project {
+    margin-top: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.project:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* 대표 이미지 */
+.project-image {
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999999;
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 프로젝트 제목 */
+.project h2 {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin: 0 0 8px;
+    font-size: 26px;
+}
+
+/* 프로젝트 분류 및 기간 */
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: #777777;
+    font-size: 14px;
+}
+
+/* 프로젝트 설명 */
+.project-description {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+/* 프로젝트 소제목 */
+.project h3 {
+    margin: 24px 0 8px;
+    font-size: 17px;
+}
+
+/* 포트폴리오 파일 영역 */
+.project-files {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* 파일 링크 */
+.file-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    color: #333333;
+    text-decoration: none;
+    transition: background-color 0.2s,
+                border-color 0.2s;
+}
+
+.file-link:hover {
+    background-color: #f5f5f5;
+    border-color: #aaaaaa;
+}
+
+.file-link span {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* 추가 자료 링크 */
+.reference-links {
+    margin: 12px 0 0;
+    padding-left: 24px;
+    font-size: 14px;
+}
+
+.reference-links li {
+    margin: 8px 0;
+}
+
+.reference-links a {
+    color: #555555;
+    text-decoration: none;
+}
+
+.reference-links a:hover {
+    text-decoration: underline;
+}
+
+/* 모바일 화면 대응 */
+@media (max-width: 600px) {
+    .project-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .project h2 {
+        font-size: 22px;
+    }
+
+    .project-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .file-link {
+        padding: 14px 16px;
+    }
+}
